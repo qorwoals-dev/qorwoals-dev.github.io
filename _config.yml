@@ -1,0 +1,57 @@
+# ─────────────────────────────────────────────
+#  사이트 기본 정보 (여기만 고치면 전체에 반영돼요)
+# ─────────────────────────────────────────────
+title: "Jaemin Baek"            # 왼쪽 위 사이트 이름
+blog_title: "Jaemin Baek's blog" # 글 목록 위 제목
+description: "A tech blog by a student learning app development"
+author: "Jaemin Baek"
+lang: en
+
+# GitHub Pages 주소
+# 저장소 이름을 qorwoals-dev.github.io 로 만들면 아래 그대로 두면 됩니다.
+url: "https://qorwoals-dev.github.io"
+baseurl: ""   # 저장소 이름이 다르면 "/저장소이름" 으로 바꾸세요 (예: "/blog")
+
+# 상단 메뉴
+nav:
+  - title: Projects
+    url: /projects/
+  - title: About
+    url: /about/
+  - title: RSS
+    url: /feed.xml
+
+# 홈 화면 "Find me online" 목록
+links:
+  - label: GitHub
+    text: qorwoals-dev
+    url: https://github.com/qorwoals-dev
+  - label: velog
+    text: "@qorwoals-dev"
+    url: https://velog.io/@qorwoals-dev
+
+# ─────────────────────────────────────────────
+#  빌드 설정 (보통 건드릴 필요 없음)
+# ─────────────────────────────────────────────
+permalink: /blog/:title/
+defaults:
+  - scope: { path: "", type: posts }
+    values: { layout: post }
+  - scope: { path: "" }
+    values: { layout: page }
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+feed:
+  path: feed.xml
+exclude:
+  - velog/
+  - reports/
+  - ROUTINE.md
+  - README.md
+  - Gemfile
+  - Gemfile.lock

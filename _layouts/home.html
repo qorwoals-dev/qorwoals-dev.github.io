@@ -1,0 +1,27 @@
+---
+layout: default
+---
+{{ content }}
+
+<h1>Find me online</h1>
+<ul>
+	{% for link in site.links %}
+	<li>{{ link.label }}: <a href="{{ link.url }}">{{ link.text }}</a></li>
+	{% endfor %}
+</ul>
+
+<h1>{{ site.blog_title }}</h1>
+
+<section class="articles">
+	{% for post in site.posts %}
+	<div class="article">
+		<div class="byline">
+			<div class="date">{{ post.date | date: "%B %d, %Y" }}</div>
+			<div class="tags">{{ post.tags | join: ", " }}</div>
+		</div>
+		<div class="link">
+			<a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+		</div>
+	</div>
+	{% endfor %}
+</section>
