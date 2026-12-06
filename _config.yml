@@ -6,6 +6,7 @@ blog_title: "Jaemin Baek's blog" # 글 목록 위 제목
 description: "A tech blog by a student learning app development"
 author: "Jaemin Baek"
 lang: en
+timezone: Asia/Seoul
 
 # GitHub Pages 주소
 # 저장소 이름을 qorwoals-dev.github.io 로 만들면 아래 그대로 두면 됩니다.
