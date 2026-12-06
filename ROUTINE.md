@@ -18,7 +18,8 @@ Each article is produced in **two languages**:
 - **English** → `_posts/` (published on the GitHub Pages blog when the PR is merged)
 - **Korean** → `velog/` (the author copies it to velog by hand; never published by this repo)
 
-Never publish directly. Always open a Pull Request for human review.
+Publishing is automatic: open a Pull Request for the record, then merge it yourself
+(see step 8). The author reviews published posts afterwards.
 
 ## 1. Topic discovery
 
@@ -115,7 +116,11 @@ sources used, fact-check results, rejected topics and reasons, unresolved issues
 - Commit only the new files in `_posts/`, `velog/`, and `reports/`.
 - Open a Pull Request titled `Drafts for YYYY-MM-DD` listing the article titles (EN/KO),
   sources, fact-check status, and any concerns.
-- Never merge. Never push to `main`. Never delete or overwrite existing posts.
+- Then merge that Pull Request into `main` yourself (squash merge), only if it contains
+  nothing but new files under `_posts/`, `velog/`, and `reports/`. Merging publishes the
+  English posts on the blog.
+- Do not merge an article that failed fact-checking: leave it out of the PR instead.
+- Never push directly to `main`. Never delete or overwrite existing posts.
 
 ## 9. Quality over quantity
 
